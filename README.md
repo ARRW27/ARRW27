@@ -121,7 +121,7 @@ Status  : ● Open to collab & building in public
 <p align="center">
   <a href="https://github.com/ARRW27"><img src="https://img.shields.io/badge/GITHUB-ARRW27-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/aryan2779"><img src="https://img.shields.io/badge/LINKEDIN-ARYAN_KUMAR-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://leetcode.com/YOUR_LEETCODE_ID"><img src="https://img.shields.io/badge/LEETCODE-YOUR_ID-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<a href="https://leetcode.com/u/ARRW/"><img src="https://img.shields.io/badge/LEETCODE-ARRW-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 </p>
 
 <p align="center">
