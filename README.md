@@ -10,17 +10,10 @@
 </p>
 
 ---
-
 <h3 align="center"><code>aryan@github ~ $ ./contributions.sh</code></h3>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/39d353/ARRW27" width="90%" />
-</p>
-
-<h3 align="center"><code>aryan@github ~ $ ./activity-graph.sh</code></h3>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ARRW27&bg_color=0d1117&color=39d353&line=39d353&point=ffffff&area=true&hide_border=true" width="95%" />
+  <img src="https://raw.githubusercontent.com/ARRW27/ARRW27/output/github-snake-dark.svg" alt="Contribution snake" width="95%" />
 </p>
 
 <h3 align="center"><code>aryan@github ~ $ whoami</code></h3>
